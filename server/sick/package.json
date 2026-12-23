@@ -34,7 +34,7 @@
     "grunt-po2json": "git+https://github.com/rockykitamura/grunt-po2json.git",
     "jquery": "^3.2.1",
     "load-grunt-tasks": "^5.0.0",
-    "npm-check-updates": "^16.0.0",
+    "npm-check-updates": "^23.0.0",
     "snyk": "^1.28.1",
     "xo": "^0.58.0"
   },
